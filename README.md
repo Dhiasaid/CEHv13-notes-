@@ -8,11 +8,11 @@ Each module is a standalone Markdown file with concepts, tables, commands, tools
 
 | # | Module | Notes | Status |
 |---|---|---|---|
-| 01 | Introduction to Ethical Hacking | [CEHv13_Module_01_Intro_to_Ethical_Hacking.md](CEHv13_Module_01_Intro_to_Ethical_Hacking.md) | ✅ Done |
-| 02 | Footprinting and Reconnaissance | [CEHv13_Module_02_Footprinting_and_Reconnaissance.md](CEHv13_Module_02_Footprinting_and_Reconnaissance.md) | ✅ Done |
-| 03 | Scanning Networks | [CEHv13_Module_03_Scanning_Networks.md](CEHv13_Module_03_Scanning_Networks.md) | ✅ Done |
-| 04 | Enumeration | [CEHv13_Module_04_Enumeration.md](CEHv13_Module_04_Enumeration.md) | ✅ Done |
-| 05 | Vulnerability Analysis | _coming soon_ | ⬜ |
+| 01 | Introduction to Ethical Hacking | [Module_01_Intro_to_Ethical_Hacking.md](Module_01_Intro_to_Ethical_Hacking.md) | ✅ Done |
+| 02 | Footprinting and Reconnaissance | [Module_02_Footprinting_and_Reconnaissance.md](Module_02_Footprinting_and_Reconnaissance.md) | ✅ Done |
+| 03 | Scanning Networks | [Module_03_Scanning_Networks.md](Module_03_Scanning_Networks.md) | ✅ Done |
+| 04 | Enumeration | [Module_04_Enumeration.md](Module_04_Enumeration.md) | ✅ Done |
+| 05 | Vulnerability Analysis | [Module_05_Vulnerability_Analysis.md](Module_05_Vulnerability_Analysis.md) | ✅  Done |
 | 06 | System Hacking | _coming soon_ | ⬜ |
 | 07 | Malware Threats | _coming soon_ | ⬜ |
 | 08 | Sniffing | _coming soon_ | ⬜ |
