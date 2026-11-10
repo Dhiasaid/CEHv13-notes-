@@ -13,7 +13,7 @@ Each module is a standalone Markdown file with concepts, tables, commands, tools
 | 03 | Scanning Networks | [Module_03_Scanning_Networks.md](Module_03_Scanning_Networks.md) | ✅ Done |
 | 04 | Enumeration | [Module_04_Enumeration.md](Module_04_Enumeration.md) | ✅ Done |
 | 05 | Vulnerability Analysis | [Module_05_Vulnerability_Analysis.md](Module_05_Vulnerability_Analysis.md) | ✅  Done |
-| 06 | System Hacking | _coming soon_ | ⬜ |
+| 06 | System Hacking | [Module_06_System_Hacking.md](Module_06_System_Hacking.md) | ✅  Done |
 | 07 | Malware Threats | _coming soon_ | ⬜ |
 | 08 | Sniffing | _coming soon_ | ⬜ |
 | 09 | Social Engineering | _coming soon_ | ⬜ |
